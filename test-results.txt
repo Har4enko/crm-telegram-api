@@ -1,0 +1,20 @@
+
+> crm-telegram-api@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: HTTP contract, persistence, concurrency and retry
+ok 1 - HTTP contract, persistence, concurrency and retry
+  ---
+  duration_ms: 178.916857
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 435.412764
